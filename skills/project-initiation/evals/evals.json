@@ -1,0 +1,23 @@
+{
+  "skill_name": "project-initiation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想做一个 AI 知识库 app，还没开始写代码。请帮我初始化一个适合 Codex 后续开发的项目文件结构和第一版文档。",
+      "expected_output": "Should identify this as a Tier 1 / unvalidated project and create the lightweight Minimum set (AGENTS.md, README.md, .gitignore, .env.example, CONSTITUTION.md, PRODUCT_BRIEF.md with riskiest-assumption + success signal, MVP.md, spec.md, tasks.md, acceptance.md, app/, scripts/check.sh). Should NOT pre-create empty heavy docs like DATA_MODEL.md, API.md, ARCHITECTURE.md, or ADRs. Should report the chosen tier, which docs are deferred, their unlock triggers, and next steps.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我有一个混乱的项目文件夹，里面文档、设计图、代码都混在一起。请帮我整理成适合 vibe coding 前准备的结构，但先不要移动文件，只给方案。",
+      "expected_output": "Should advise a safe restructuring plan with docs/app/assets separation, MVP and milestones, Git/versioning guidance, and no destructive file operations. Should inspect first, judge the project tier, only propose missing docs, and explicitly avoid overwriting or moving existing files (idempotent behavior).",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "帮我为一个 Next.js + Supabase 的小型 SaaS 项目写初始化 docs，重点是 PRD、MVP、spec、tasks 和验收标准，让 Codex 可以按任务开发。",
+      "expected_output": "Should treat this as Tier 2, start from the Minimum set and add the docs the work actually reaches, including a success signal for the SaaS. Should generate concise content tailored to Next.js + Supabase with task breakdown and verification commands, while deferring docs whose triggers have not fired yet (e.g. ARCHITECTURE.md until multiple components interact).",
+      "files": []
+    }
+  ]
+}
